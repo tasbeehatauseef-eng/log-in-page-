@@ -1,0 +1,113 @@
+body{
+background-color: rgb(255, 213, 2);
+
+}
+
+table{
+
+   margin: auto;
+padding-top: 100px;
+
+
+}
+
+
+#abc{
+
+  
+border-top-left-radius: 10px;
+border-top-right-radius:10px; ;
+background-color: rgb(181, 176, 37) ;
+font-size: xx-large;
+}
+
+td{
+
+    display: inline-block;
+    position: relative;
+    top: 20px;
+    left: 30px;
+;
+}
+
+
+.abc2{ 
+    border: 1px solid;
+    border-top: 500px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+display: inline-block;
+height: 350px;
+width: 400px;
+    background-color: white;
+}
+
+input{
+
+    position: relative;
+    top: 20px;
+   right: 7px;
+
+}
+img{
+
+    width: 50px;
+}
+#email
+{
+background-image: url(https://media.istockphoto.com/id/945084654/vector/email-icon-yellow-square-button.jpg?s=612x612&w=0&k=20&c=muRY19THvnctfM_pi8bdzXqj5VYtiLjlFuq-Puq2qoM=);
+background-size: 40px;
+background-repeat: no-repeat;
+padding-left: 50px;
+}
+
+#passward{
+
+    background-image: url(https://static.vecteezy.com/system/resources/previews/037/833/872/non_2x/password-glyph-square-two-color-icon-vector.jpg);
+    background-size: 40px;
+    background-repeat: no-repeat;
+    padding-left: 50px;
+}
+
+
+#def{
+
+    position: absolute;
+    left: 500px;
+    bottom: 300px;
+    font-size: 20px;
+
+}
+
+button{
+
+    position: absolute;
+    left: 500px;
+    bottom: 240px;
+    left: 500px;
+    font-size: 30px;
+    background-color: rgb(232, 226, 55);
+
+
+}
+ button :hover{
+
+    background-color: rgb(246, 255, 0);
+
+ }
+
+ H4{
+    
+    position: absolute;
+    left: 500px;
+    bottom: 165px;
+
+ }
+
+ a{
+ position: absolute;
+    left: 658px;
+    bottom: 185px;
+    
+
+ }
